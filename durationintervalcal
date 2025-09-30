@@ -1,0 +1,20 @@
+<?php
+header('Content-Type: application/json');
+include("includes/dbconnection.php");
+
+$user_id = $_GET['user_id'] ?? null;
+
+if ($user_id) {
+    $stmt = $conn->prepare("SELECT AVG(duration) as avg_duration, AVG(interval_days) as avg_interval FROM user_cycles WHERE user_id = ? AND interval_days IS NOT NULL");
+    $stmt->bind_param("i", $user_id);
+    $stmt->execute();
+    $result = $stmt->get_result()->fetch_assoc();
+
+    echo json_encode([
+        "success" => true,
+        "average_duration" => round($result['avg_duration'], 2),
+        "average_interval" => round($result['avg_interval'], 2)
+    ]);
+} else {
+    echo json_encode(["success" => false, "message" => "User ID is required"]);
+}

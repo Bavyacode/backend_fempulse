@@ -1,0 +1,28 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```json\n[\n  {\n    \"tip\": \"Track your overeating episodes – note the time, food, and your mood. This helps identify triggers related to your luteal phase and potential motivation shifts. 📝\",\n    \"emoji\": \"📊\"\n  },\n  {\n    \"tip\": \"Try a 15-minute brisk walk or bodyweight circuit (squats, push-ups, lunges) to combat irritability and boost energy levels. 💪\",\n    \"emoji\": \"🏃\u200d♀️\"\n  },\n  {\n    \"tip\": \"Schedule a 10-minute mindfulness exercise – focus on your breath or a guided meditation app – to manage forgetfulness and reduce stress. 🧘\",\n    \"emoji\": \"🎧\"\n  },\n  {\n    \"tip\": \"Prepare a small, healthy snack pack with nuts, Greek yogurt, and a piece of fruit to combat impulsive overeating when motivation dips. 🍎\",\n    \"emoji\": \"🥜\"\n  },\n  {\n    \"tip\": \"During your luteal phase, prioritize complex carbohydrates like sweet potatoes or quinoa to stabilize blood sugar and mood swings. 🍠\",\n    \"emoji\": \"🍚\"\n  },\n  {\n    \"tip\": \"Break down large tasks into smaller, manageable chunks – especially helpful with forgetfulness – and reward yourself after each completion. 🎯\",\n    \"emoji\": \"✅\"\n  }\n]\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 230,
+    "totalTokenCount": 230,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 230
+      }
+    ]
+  },
+  "modelVersion": "gemma-3-4b-it",
+  "responseId": "aU3EaP6KOb7Sz7IPsMnv-Q8"
+}
